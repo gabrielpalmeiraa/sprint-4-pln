@@ -1,0 +1,167 @@
+{
+  "concordancia_nivel": {
+    "v1": 5,
+    "v2": 8,
+    "total": 8
+  },
+  "rouge_resumos": [
+    {
+      "tokenizador": "padrão (Sprint 3)",
+      "texto": "v1",
+      "ROUGE-1": 0.495,
+      "ROUGE-2": 0.262,
+      "ROUGE-L": 0.47
+    },
+    {
+      "tokenizador": "padrão (Sprint 3)",
+      "texto": "v2",
+      "ROUGE-1": 0.593,
+      "ROUGE-2": 0.404,
+      "ROUGE-L": 0.574
+    },
+    {
+      "tokenizador": "PT (Sprint 4)",
+      "texto": "v1",
+      "ROUGE-1": 0.483,
+      "ROUGE-2": 0.233,
+      "ROUGE-L": 0.456
+    },
+    {
+      "tokenizador": "PT (Sprint 4)",
+      "texto": "v2",
+      "ROUGE-1": 0.586,
+      "ROUGE-2": 0.386,
+      "ROUGE-L": 0.565
+    }
+  ],
+  "checklist_objetivo": [
+    {
+      "criterio": "nivel_explicito",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "criterio": "tag",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "criterio": "portugues_correto",
+      "v1": 0.0,
+      "v2": 1.0
+    },
+    {
+      "criterio": "valor_atual",
+      "v1": 0.333,
+      "v2": 1.0
+    },
+    {
+      "criterio": "desvio_com_unidade",
+      "v1": 0.0,
+      "v2": 1.0
+    },
+    {
+      "criterio": "formato_br",
+      "v1": 0.0,
+      "v2": 1.0
+    },
+    {
+      "criterio": "recomendacao_proporcional",
+      "v1": 0.5,
+      "v2": 1.0
+    },
+    {
+      "criterio": "MÉDIA GERAL",
+      "v1": 0.405,
+      "v2": 1.0
+    }
+  ],
+  "classificador": {
+    "modelo": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "configs": [
+      {
+        "config": "v1",
+        "acuracia": 0.733,
+        "f1_macro": 0.72,
+        "erros": 4
+      },
+      {
+        "config": "v2a",
+        "acuracia": 1.0,
+        "f1_macro": 1.0,
+        "erros": 0
+      },
+      {
+        "config": "v2b",
+        "acuracia": 0.933,
+        "f1_macro": 0.931,
+        "erros": 1
+      }
+    ],
+    "config_final": "v2a",
+    "f1_por_categoria": {
+      "v1": {
+        "manutencao_corretiva": 0.6,
+        "manutencao_preventiva": 0.5,
+        "anomalia_eletrica": 1.0,
+        "anomalia_mecanica": 1.0,
+        "operacao_normal": 0.5
+      },
+      "v2a": {
+        "manutencao_corretiva": 1.0,
+        "manutencao_preventiva": 1.0,
+        "anomalia_eletrica": 1.0,
+        "anomalia_mecanica": 1.0,
+        "operacao_normal": 1.0
+      },
+      "v2b": {
+        "manutencao_corretiva": 0.86,
+        "manutencao_preventiva": 1.0,
+        "anomalia_eletrica": 1.0,
+        "anomalia_mecanica": 0.8,
+        "operacao_normal": 1.0
+      }
+    },
+    "limiar_revisao": 0.5
+  },
+  "relatorio": {
+    "citacoes_corretas_v1": [
+      3,
+      7
+    ],
+    "citacoes_corretas_v2": [
+      11,
+      11
+    ],
+    "rouge": [
+      {
+        "tokenizador": "padrão",
+        "relatorio": "v1",
+        "ROUGE-1": 0.508,
+        "ROUGE-2": 0.277,
+        "ROUGE-L": 0.381
+      },
+      {
+        "tokenizador": "padrão",
+        "relatorio": "v2",
+        "ROUGE-1": 0.392,
+        "ROUGE-2": 0.164,
+        "ROUGE-L": 0.229
+      },
+      {
+        "tokenizador": "PT",
+        "relatorio": "v1",
+        "ROUGE-1": 0.467,
+        "ROUGE-2": 0.238,
+        "ROUGE-L": 0.352
+      },
+      {
+        "tokenizador": "PT",
+        "relatorio": "v2",
+        "ROUGE-1": 0.348,
+        "ROUGE-2": 0.145,
+        "ROUGE-L": 0.199
+      }
+    ]
+  }
+}

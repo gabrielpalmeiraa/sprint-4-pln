@@ -1,0 +1,26 @@
+RELATÓRIO OPERACIONAL - Forzy Digital Twin (v2)
+Período: Semana de 15 a 19/06/2026
+=================================================================
+
+1. ALERTAS EMITIDOS
+   12 alertas no período: 6 leves, 3 moderados e 3 críticos.
+   (fonte: ALR001, ALR002, ALR003, ALR004, ALR005, ALR006, ALR007, ALR008, ALR009, ALR010, ALR011, ALR012)
+
+2. EQUIPAMENTOS EM RISCO (ordenados por número de alertas críticos)
+   - MOT-002-L2 (Planta 01 / Linha 2 / Estação E-03): 18/06 14:32 temperatura moderado (ALR001); 18/06 14:32 vibração moderado (ALR002); 18/06 14:32 corrente elétrica leve (ALR003); 19/06 02:15 temperatura crítico (ALR009). Tendência de agravamento.
+   - MOT-005-L1 (Planta 01 / Linha 1 / Estação E-02): 18/06 11:47 temperatura leve (ALR005); 19/06 05:40 vibração crítico (ALR010). Tendência de agravamento.
+   - MOT-010-L4 (Planta 02 / Linha 4 / Estação E-15): 18/06 13:00 temperatura leve (ALR008); 19/06 07:55 corrente elétrica crítico (ALR011). Tendência de agravamento.
+   - MOT-003-L3 (Planta 02 / Linha 3 / Estação E-07): 18/06 09:10 vibração moderado (ALR004).
+
+3. TENDÊNCIAS OBSERVADAS
+   Vibração foi a grandeza mais frequente entre os alertas moderados e críticos (3 de 6; fonte: ALR002, ALR004, ALR010).
+   3 evento(s) de manutenção corretiva (fonte: EVT01, EVT07, EVT13).
+   3 evento(s) de manutenção preventiva (fonte: EVT02, EVT06, EVT11).
+   3 evento(s) de anomalia elétrica (fonte: EVT03, EVT08, EVT12).
+   2 evento(s) de anomalia mecânica (fonte: EVT04, EVT09).
+   1 evento(s) com classificação de baixa confiança, encaminhados para revisão humana (fonte: EVT14).
+
+4. RECOMENDAÇÕES PRELIMINARES
+   Parada e inspeção imediata dos ativos com alerta crítico: MOT-002-L2, MOT-005-L1, MOT-010-L4.
+   Inspeção ainda neste turno dos ativos com alerta moderado: MOT-003-L3.
+   Revisar o plano preventivo para vibração, grandeza mais recorrente nos desvios do período.

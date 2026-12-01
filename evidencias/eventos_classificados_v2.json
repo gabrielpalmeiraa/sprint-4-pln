@@ -1,0 +1,122 @@
+[
+  {
+    "id": "EVT01",
+    "tag": "MOT-002-L2",
+    "texto": "Substituído rolamento dianteiro do motor após ruído anormal e vibração elevada detectados durante inspeção.",
+    "gabarito": "manutencao_corretiva",
+    "predicao": "manutencao_corretiva",
+    "confianca": 0.997
+  },
+  {
+    "id": "EVT02",
+    "tag": "MOT-005-L1",
+    "texto": "Troca programada de óleo lubrificante e verificação de alinhamento conforme plano de manutenção trimestral.",
+    "gabarito": "manutencao_preventiva",
+    "predicao": "manutencao_preventiva",
+    "confianca": 0.996
+  },
+  {
+    "id": "EVT03",
+    "tag": "MOT-010-L4",
+    "texto": "Curto-circuito identificado no enrolamento do estator, motor desligado por proteção de sobrecorrente.",
+    "gabarito": "anomalia_eletrica",
+    "predicao": "anomalia_eletrica",
+    "confianca": 0.858
+  },
+  {
+    "id": "EVT04",
+    "tag": "MOT-003-L3",
+    "texto": "Desalinhamento do acoplamento causando vibração excessiva no mancal, folga mecânica identificada.",
+    "gabarito": "anomalia_mecanica",
+    "predicao": "anomalia_mecanica",
+    "confianca": 0.911
+  },
+  {
+    "id": "EVT05",
+    "tag": "MOT-001-L1",
+    "texto": "Motor operando normalmente, todas as leituras dentro da faixa nominal durante o turno.",
+    "gabarito": "operacao_normal",
+    "predicao": "operacao_normal",
+    "confianca": 0.911
+  },
+  {
+    "id": "EVT06",
+    "tag": "MOT-006-L4",
+    "texto": "Reaperto de bornes e limpeza do quadro elétrico realizados conforme checklist mensal.",
+    "gabarito": "manutencao_preventiva",
+    "predicao": "manutencao_preventiva",
+    "confianca": 0.999
+  },
+  {
+    "id": "EVT07",
+    "tag": "MOT-002-L2",
+    "texto": "Substituição emergencial do capacitor de partida queimado, motor estava sem partir.",
+    "gabarito": "manutencao_corretiva",
+    "predicao": "manutencao_corretiva",
+    "confianca": 0.92
+  },
+  {
+    "id": "EVT08",
+    "tag": "MOT-009-L1",
+    "texto": "Falha de isolamento detectada no cabeamento, resistência de isolação abaixo do mínimo aceitável.",
+    "gabarito": "anomalia_eletrica",
+    "predicao": "anomalia_eletrica",
+    "confianca": 0.931
+  },
+  {
+    "id": "EVT09",
+    "tag": "MOT-008-L2",
+    "texto": "Rolamento traseiro apresentando desgaste excessivo e folga radial acima do limite tolerado.",
+    "gabarito": "anomalia_mecanica",
+    "predicao": "anomalia_mecanica",
+    "confianca": 0.858
+  },
+  {
+    "id": "EVT10",
+    "tag": "MOT-007-L2",
+    "texto": "Inspeção termográfica trimestral realizada sem apontamentos, equipamento em condição nominal.",
+    "gabarito": "operacao_normal",
+    "predicao": "operacao_normal",
+    "confianca": 0.623
+  },
+  {
+    "id": "EVT11",
+    "tag": "MOT-004-L3",
+    "texto": "Lubrificação programada dos rolamentos realizada conforme cronograma preventivo do fabricante.",
+    "gabarito": "manutencao_preventiva",
+    "predicao": "manutencao_preventiva",
+    "confianca": 0.999
+  },
+  {
+    "id": "EVT12",
+    "tag": "MOT-005-L1",
+    "texto": "Motor parado após disjuntor atuar por sobrecorrente; suspeita de curto entre espiras do enrolamento.",
+    "gabarito": "anomalia_eletrica",
+    "predicao": "anomalia_eletrica",
+    "confianca": 0.928
+  },
+  {
+    "id": "EVT13",
+    "tag": "MOT-010-L4",
+    "texto": "Troca do rolamento dianteiro após ruído metálico constante identificado pela equipe de operação.",
+    "gabarito": "manutencao_corretiva",
+    "predicao": "manutencao_corretiva",
+    "confianca": 0.994
+  },
+  {
+    "id": "EVT14",
+    "tag": "MOT-003-L3",
+    "texto": "Base do motor com fixação solta, gerando vibração estrutural transmitida à esteira.",
+    "gabarito": "anomalia_mecanica",
+    "predicao": "anomalia_mecanica",
+    "confianca": 0.458
+  },
+  {
+    "id": "EVT15",
+    "tag": "MOT-006-L4",
+    "texto": "Turno concluído sem intercorrências, parâmetros elétricos e mecânicos estáveis durante todo o período.",
+    "gabarito": "operacao_normal",
+    "predicao": "operacao_normal",
+    "confianca": 0.753
+  }
+]

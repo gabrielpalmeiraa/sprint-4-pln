@@ -1,0 +1,34 @@
+FICHA DO ATIVO MOT-010-L4 | Siemens SIMOTICS SD | Planta 02 / Linha 4 / Estação E-15
+Função: Motor Siemens instalado no setor de utilidades para acionamento do compressor de ar comprimido da área 3. Classe de eficiência IE3, baixo consumo energético.
+------------------------------------------------------------------------------------------
+Alertas (mais antigo primeiro):
+  [ALR008 | LEVE] Alerta leve no motor MOT-010-L4: a temperatura está em 90 °C, +5 K acima do baseline de 85 °C nas últimas 2 horas. Manter monitoramento e reavaliar a leitura em até 4 horas.
+      critério do nível: ΔT = 5 K < 10 K
+  [ALR011 | CRÍTICO] ALERTA CRÍTICO no motor MOT-010-L4: a corrente elétrica chegou a 78 A, +22 A acima do baseline de 56 A nas últimas 2 horas. Desligar o motor imediatamente e verificar sobrecarga ou curto-circuito.
+      critério do nível: 139% de In (≥ 125%, acima do ajuste do relé)
+Eventos registrados:
+  [EVT03] anomalia elétrica (confiança 0.86, automático): Curto-circuito identificado no enrolamento do estator, motor desligado por proteção de sobrecorrente.
+  [EVT13] manutenção corretiva (confiança 0.99, automático): Troca do rolamento dianteiro após ruído metálico constante identificado pela equipe de operação.
+------------------------------------------------------------------------------------------
+Estado: CRÍTICO. Manter o motor parado até a conclusão da inspeção.
+
+FICHA DO ATIVO MOT-003-L3 | ABB M3BP 160 | Planta 02 / Linha 3 / Estação E-07
+Função: Motor ABB para acionamento do compressor de ar de alta pressão. Ciclo de trabalho S1, partida direta, manutenção preventiva a cada 500 horas.
+------------------------------------------------------------------------------------------
+Alertas (mais antigo primeiro):
+  [ALR004 | MODERADO] Alerta moderado no motor MOT-003-L3: a vibração está em 3,9 mm/s, +1,6 mm/s acima do baseline de 2,3 mm/s nas últimas 2 horas. Inspecionar rolamentos e alinhamento ainda neste turno.
+      critério do nível: +70% sobre o baseline (entre 30% e 100%)
+Eventos registrados:
+  [EVT04] anomalia mecânica (confiança 0.91, automático): Desalinhamento do acoplamento causando vibração excessiva no mancal, folga mecânica identificada.
+  [EVT14] anomalia mecânica (confiança 0.46, REVISÃO HUMANA): Base do motor com fixação solta, gerando vibração estrutural transmitida à esteira.
+------------------------------------------------------------------------------------------
+Estado: ATENÇÃO. Programar inspeção ainda neste turno.
+
+FICHA DO ATIVO MOT-004-L3 | WEG W21 | Planta 02 / Linha 3 / Estação E-09
+Função: Motor de indução trifásico WEG controlado por inversor de frequência para acionamento da esteira transportadora com velocidade variável.
+------------------------------------------------------------------------------------------
+Alertas: nenhum alerta no período.
+Eventos registrados:
+  [EVT11] manutenção preventiva (confiança 1.00, automático): Lubrificação programada dos rolamentos realizada conforme cronograma preventivo do fabricante.
+------------------------------------------------------------------------------------------
+Estado: NORMAL. Sem alertas ativos; seguir o plano de manutenção.

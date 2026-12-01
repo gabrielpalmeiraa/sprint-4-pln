@@ -1,0 +1,9 @@
+Módulo,Métrica,v1 (Sprint 3),"v2 (Sprint 4, classificador v2a)"
+Resumos,Concordância de nível com a equipe,5/8,8/8
+Resumos,ROUGE-L médio (tokenizador padrão),0.47,0.574
+Resumos,ROUGE-L médio (tokenizador PT),0.456,0.565
+Resumos,Checklist objetivo (média),0.405,1.0
+Classificador,Acurácia,0.733,1.0
+Classificador,F1-macro,0.72,1.0
+Relatório,Citações de eventos corretas,3/7,11/11
+Relatório,ROUGE-L (tokenizador PT),0.352,0.199

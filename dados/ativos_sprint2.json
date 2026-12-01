@@ -1,0 +1,208 @@
+{
+  "projeto": "Forzy — Digital Twin Motor Elétrico",
+  "sprint": "Sprint 2",
+  "data": "2026-05-27",
+  "total_ativos": 10,
+  "ativos": [
+    {
+      "tag": "MOT-001-L1",
+      "fabricante": "WEG",
+      "modelo": "W22 Plus",
+      "localizacao": "Planta 01 / Linha 1 / Estação E-01",
+      "descricao": "Motor elétrico trifásico WEG responsável pelo acionamento da bomba centrífuga principal da linha de produção 1, setor de compressores.",
+      "especificacao_tecnica": "Potência: 7,5 kW | Tensão: 380V | Corrente nominal: 15A | Rotação: 1750 RPM | Frequência: 60Hz | IP55 | Classe F | IE3",
+      "texto_embedding": "MOT-001-L1 — WEG W22 Plus. Motor elétrico trifásico WEG responsável pelo acionamento da bomba centrífuga principal da linha de produção 1, setor de compressores. Localização: Planta 01 / Linha 1 / Estação E-01. Especificação técnica: Potência: 7,5 kW | Tensão: 380V | Corrente nominal: 15A | Rotação: 1750 RPM | Frequência: 60Hz | IP55 | Classe F | IE3.",
+      "embedding_dim": 384,
+      "estado_operacional": "normal",
+      "descricao_operacional": "MOT-001-L1 operando dentro dos parâmetros normais. Última leitura: 381V, 14.8A, 1748 RPM. Temperatura: 72°C | Vibração: 2.1 mm/s. Nenhum alarme ativo.",
+      "sensor": {
+        "tensao_V": 381,
+        "corrente_A": 14.8,
+        "rpm": 1748,
+        "temperatura_C": 72,
+        "vibracao_mms": 2.1,
+        "estado": "normal"
+      }
+    },
+    {
+      "tag": "MOT-002-L2",
+      "fabricante": "Siemens",
+      "modelo": "SIMOTICS SD",
+      "localizacao": "Planta 01 / Linha 2 / Estação E-03",
+      "descricao": "Motor Siemens para acionamento do ventilador de exaustão do forno de tratamento térmico. Operação contínua em ambiente com alta temperatura e presença de gases.",
+      "especificacao_tecnica": "Potência: 15 kW | Tensão: 380V | Corrente nominal: 28,5A | Rotação: 3500 RPM | Frequência: 60Hz | IP55 | IE3",
+      "texto_embedding": "MOT-002-L2 — Siemens SIMOTICS SD. Motor Siemens para acionamento do ventilador de exaustão do forno de tratamento térmico. Operação contínua em ambiente com alta temperatura e presença de gases. Localização: Planta 01 / Linha 2 / Estação E-03. Especificação técnica: Potência: 15 kW | Tensão: 380V | Corrente nominal: 28,5A | Rotação: 3500 RPM | Frequência: 60Hz | IP55 | IE3.",
+      "embedding_dim": 384,
+      "estado_operacional": "alerta",
+      "descricao_operacional": "ALERTA — MOT-002-L2: temperatura elevada (95°C), vibração acima do limite (4.2 mm/s), corrente elevada (32.1A). Leitura atual: 378V, 32.1A, 3480 RPM. Recomendação: inspecionar o equipamento. Acionar ordem de serviço se a condição persistir por mais de 30 minutos.",
+      "sensor": {
+        "tensao_V": 378,
+        "corrente_A": 32.1,
+        "rpm": 3480,
+        "temperatura_C": 95,
+        "vibracao_mms": 4.2,
+        "estado": "alerta"
+      }
+    },
+    {
+      "tag": "MOT-003-L3",
+      "fabricante": "ABB",
+      "modelo": "M3BP 160",
+      "localizacao": "Planta 02 / Linha 3 / Estação E-07",
+      "descricao": "Motor ABB para acionamento do compressor de ar de alta pressão. Ciclo de trabalho S1, partida direta, manutenção preventiva a cada 500 horas.",
+      "especificacao_tecnica": "Potência: 11 kW | Tensão: 440V | Corrente nominal: 22A | Rotação: 1760 RPM | Torque: 60 N·m | Frequência: 60Hz | Classe B",
+      "texto_embedding": "MOT-003-L3 — ABB M3BP 160. Motor ABB para acionamento do compressor de ar de alta pressão. Ciclo de trabalho S1, partida direta, manutenção preventiva a cada 500 horas. Localização: Planta 02 / Linha 3 / Estação E-07. Especificação técnica: Potência: 11 kW | Tensão: 440V | Corrente nominal: 22A | Rotação: 1760 RPM | Torque: 60 N·m | Frequência: 60Hz | Classe B.",
+      "embedding_dim": 384,
+      "estado_operacional": "alerta",
+      "descricao_operacional": "ALERTA — MOT-003-L3: vibração acima do limite (3.9 mm/s). Leitura atual: 441V, 21.5A, 1758 RPM. Recomendação: inspecionar o equipamento. Acionar ordem de serviço se a condição persistir por mais de 30 minutos.",
+      "sensor": {
+        "tensao_V": 441,
+        "corrente_A": 21.5,
+        "rpm": 1758,
+        "temperatura_C": 68,
+        "vibracao_mms": 3.9,
+        "estado": "alerta"
+      }
+    },
+    {
+      "tag": "MOT-004-L3",
+      "fabricante": "WEG",
+      "modelo": "W21",
+      "localizacao": "Planta 02 / Linha 3 / Estação E-09",
+      "descricao": "Motor de indução trifásico WEG controlado por inversor de frequência para acionamento da esteira transportadora com velocidade variável.",
+      "especificacao_tecnica": "Potência: 3,7 kW | Tensão: 220/380V | Corrente nominal: 14A | Rotação: 3500 RPM | Frequência: 60Hz | IP54 | IE2 | VFD Schneider",
+      "texto_embedding": "MOT-004-L3 — WEG W21. Motor de indução trifásico WEG controlado por inversor de frequência para acionamento da esteira transportadora com velocidade variável. Localização: Planta 02 / Linha 3 / Estação E-09. Especificação técnica: Potência: 3,7 kW | Tensão: 220/380V | Corrente nominal: 14A | Rotação: 3500 RPM | Frequência: 60Hz | IP54 | IE2 | VFD Schneider.",
+      "embedding_dim": 384,
+      "estado_operacional": "normal",
+      "descricao_operacional": "MOT-004-L3 operando dentro dos parâmetros normais. Última leitura: 220V, 13.2A, 3480 RPM. Temperatura: 55°C | Vibração: 1.8 mm/s. Nenhum alarme ativo.",
+      "sensor": {
+        "tensao_V": 220,
+        "corrente_A": 13.2,
+        "rpm": 3480,
+        "temperatura_C": 55,
+        "vibracao_mms": 1.8,
+        "estado": "normal"
+      }
+    },
+    {
+      "tag": "MOT-005-L1",
+      "fabricante": "Siemens",
+      "modelo": "1LE1",
+      "localizacao": "Planta 01 / Linha 1 / Estação E-02",
+      "descricao": "Motor Siemens de alta potência para acionamento da prensa hidráulica principal. Partida suave via soft-starter, proteção IP55.",
+      "especificacao_tecnica": "Potência: 22 kW | Tensão: 380V | Corrente nominal: 42A | Rotação: 1475 RPM | Frequência: 60Hz | IP55 | IE3 | Classe F | NEMA 254T",
+      "texto_embedding": "MOT-005-L1 — Siemens 1LE1. Motor Siemens de alta potência para acionamento da prensa hidráulica principal. Partida suave via soft-starter, proteção IP55. Localização: Planta 01 / Linha 1 / Estação E-02. Especificação técnica: Potência: 22 kW | Tensão: 380V | Corrente nominal: 42A | Rotação: 1475 RPM | Frequência: 60Hz | IP55 | IE3 | Classe F | NEMA 254T.",
+      "embedding_dim": 384,
+      "estado_operacional": "normal",
+      "descricao_operacional": "MOT-005-L1 operando dentro dos parâmetros normais. Última leitura: 382V, 41.0A, 1472 RPM. Temperatura: 78°C | Vibração: 2.5 mm/s. Nenhum alarme ativo.",
+      "sensor": {
+        "tensao_V": 382,
+        "corrente_A": 41.0,
+        "rpm": 1472,
+        "temperatura_C": 78,
+        "vibracao_mms": 2.5,
+        "estado": "normal"
+      }
+    },
+    {
+      "tag": "MOT-006-L4",
+      "fabricante": "WEG",
+      "modelo": "W22 IE3",
+      "localizacao": "Planta 02 / Linha 4 / Estação E-11",
+      "descricao": "Motor WEG de alta eficiência IE3 utilizado na linha de embalagem. Acionamento com soft-starter incorporado, partida suave programada em 10 segundos.",
+      "especificacao_tecnica": "Potência: 18,5 kW | Tensão: 380/660V | Corrente nominal: 36/21A | Rotação: 1765 RPM | Frequência: 60Hz | FP: 0,88 | Rendimento: 93,6% | IP55 | Classe F",
+      "texto_embedding": "MOT-006-L4 — WEG W22 IE3. Motor WEG de alta eficiência IE3 utilizado na linha de embalagem. Acionamento com soft-starter incorporado, partida suave programada em 10 segundos. Localização: Planta 02 / Linha 4 / Estação E-11. Especificação técnica: Potência: 18,5 kW | Tensão: 380/660V | Corrente nominal: 36/21A | Rotação: 1765 RPM | Frequência: 60Hz | FP: 0,88 | Rendimento: 93,6% | IP55 | Classe F.",
+      "embedding_dim": 384,
+      "estado_operacional": "normal",
+      "descricao_operacional": "MOT-006-L4 operando dentro dos parâmetros normais. Última leitura: 379V, 35.5A, 1762 RPM. Temperatura: 80°C | Vibração: 2.8 mm/s. Nenhum alarme ativo.",
+      "sensor": {
+        "tensao_V": 379,
+        "corrente_A": 35.5,
+        "rpm": 1762,
+        "temperatura_C": 80,
+        "vibracao_mms": 2.8,
+        "estado": "normal"
+      }
+    },
+    {
+      "tag": "MOT-007-L2",
+      "fabricante": "WEG",
+      "modelo": "W22 Plus",
+      "localizacao": "Planta 01 / Linha 2 / Estação E-12",
+      "descricao": "Motor de indução trifásico para acionamento da linha de engarrafamento. Manutenção preventiva programada a cada 500 horas. Instalado em 2021.",
+      "especificacao_tecnica": "Potência: 7,5 kW | Tensão: 380V | Corrente nominal: 15A | Rotação: 1750 RPM | Frequência: 60Hz | IP55 | Classe F",
+      "texto_embedding": "MOT-007-L2 — WEG W22 Plus. Motor de indução trifásico para acionamento da linha de engarrafamento. Manutenção preventiva programada a cada 500 horas. Instalado em 2021. Localização: Planta 01 / Linha 2 / Estação E-12. Especificação técnica: Potência: 7,5 kW | Tensão: 380V | Corrente nominal: 15A | Rotação: 1750 RPM | Frequência: 60Hz | IP55 | Classe F.",
+      "embedding_dim": 384,
+      "estado_operacional": "normal",
+      "descricao_operacional": "MOT-007-L2 operando dentro dos parâmetros normais. Última leitura: 380V, 14.5A, 1749 RPM. Temperatura: 65°C | Vibração: 1.5 mm/s. Nenhum alarme ativo.",
+      "sensor": {
+        "tensao_V": 380,
+        "corrente_A": 14.5,
+        "rpm": 1749,
+        "temperatura_C": 65,
+        "vibracao_mms": 1.5,
+        "estado": "normal"
+      }
+    },
+    {
+      "tag": "MOT-008-L2",
+      "fabricante": "ABB",
+      "modelo": "M3BP 160",
+      "localizacao": "Planta 01 / Linha 2 / Estação E-14",
+      "descricao": "Motor elétrico trifásico ABB para acionamento do misturador industrial. Operação intermitente, ciclo S3, com inversor de frequência para controle de velocidade.",
+      "especificacao_tecnica": "Potência: 11 kW | Tensão: 440V | Corrente nominal: 22A | Rotação: 1760 RPM | Frequência: 60Hz | IP54 | IE2 | Classe B",
+      "texto_embedding": "MOT-008-L2 — ABB M3BP 160. Motor elétrico trifásico ABB para acionamento do misturador industrial. Operação intermitente, ciclo S3, com inversor de frequência para controle de velocidade. Localização: Planta 01 / Linha 2 / Estação E-14. Especificação técnica: Potência: 11 kW | Tensão: 440V | Corrente nominal: 22A | Rotação: 1760 RPM | Frequência: 60Hz | IP54 | IE2 | Classe B.",
+      "embedding_dim": 384,
+      "estado_operacional": "normal",
+      "descricao_operacional": "MOT-008-L2 operando dentro dos parâmetros normais. Última leitura: 438V, 21.0A, 1755 RPM. Temperatura: 60°C | Vibração: 1.9 mm/s. Nenhum alarme ativo.",
+      "sensor": {
+        "tensao_V": 438,
+        "corrente_A": 21.0,
+        "rpm": 1755,
+        "temperatura_C": 60,
+        "vibracao_mms": 1.9,
+        "estado": "normal"
+      }
+    },
+    {
+      "tag": "MOT-009-L1",
+      "fabricante": "WEG",
+      "modelo": "W22 Plus",
+      "localizacao": "Planta 01 / Linha 1 / Estação E-05",
+      "descricao": "Motor WEG para acionamento da bomba de circulação do sistema de resfriamento. Operação contínua 24h, monitoramento termográfico mensal.",
+      "especificacao_tecnica": "Potência: 5,5 kW | Tensão: 380V | Corrente nominal: 11A | Rotação: 1750 RPM | Frequência: 60Hz | IP55 | IE3",
+      "texto_embedding": "MOT-009-L1 — WEG W22 Plus. Motor WEG para acionamento da bomba de circulação do sistema de resfriamento. Operação contínua 24h, monitoramento termográfico mensal. Localização: Planta 01 / Linha 1 / Estação E-05. Especificação técnica: Potência: 5,5 kW | Tensão: 380V | Corrente nominal: 11A | Rotação: 1750 RPM | Frequência: 60Hz | IP55 | IE3.",
+      "embedding_dim": 384,
+      "estado_operacional": "normal",
+      "descricao_operacional": "MOT-009-L1 operando dentro dos parâmetros normais. Última leitura: 380V, 10.8A, 1748 RPM. Temperatura: 75°C | Vibração: 2.0 mm/s. Nenhum alarme ativo.",
+      "sensor": {
+        "tensao_V": 380,
+        "corrente_A": 10.8,
+        "rpm": 1748,
+        "temperatura_C": 75,
+        "vibracao_mms": 2.0,
+        "estado": "normal"
+      }
+    },
+    {
+      "tag": "MOT-010-L4",
+      "fabricante": "Siemens",
+      "modelo": "SIMOTICS SD",
+      "localizacao": "Planta 02 / Linha 4 / Estação E-15",
+      "descricao": "Motor Siemens instalado no setor de utilidades para acionamento do compressor de ar comprimido da área 3. Classe de eficiência IE3, baixo consumo energético.",
+      "especificacao_tecnica": "Potência: 15 kW | Tensão: 220V | Corrente nominal: 56A | Rotação: 1760 RPM | Frequência: 60Hz | IP55 | IE3 | Classe F",
+      "texto_embedding": "MOT-010-L4 — Siemens SIMOTICS SD. Motor Siemens instalado no setor de utilidades para acionamento do compressor de ar comprimido da área 3. Classe de eficiência IE3, baixo consumo energético. Localização: Planta 02 / Linha 4 / Estação E-15. Especificação técnica: Potência: 15 kW | Tensão: 220V | Corrente nominal: 56A | Rotação: 1760 RPM | Frequência: 60Hz | IP55 | IE3 | Classe F.",
+      "embedding_dim": 384,
+      "estado_operacional": "normal",
+      "descricao_operacional": "MOT-010-L4 operando dentro dos parâmetros normais. Última leitura: 219V, 55.2A, 1758 RPM. Temperatura: 82°C | Vibração: 2.3 mm/s. Nenhum alarme ativo.",
+      "sensor": {
+        "tensao_V": 219,
+        "corrente_A": 55.2,
+        "rpm": 1758,
+        "temperatura_C": 82,
+        "vibracao_mms": 2.3,
+        "estado": "normal"
+      }
+    }
+  ]
+}
