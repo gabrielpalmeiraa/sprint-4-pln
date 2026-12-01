@@ -4,7 +4,7 @@ Processamento de Linguagem Natural aplicado ao digital twin de monitoramento e m
 
 **Integrantes:** Gabriel Palmeira (RM 563522) e Mayara Mota (RM 563887) | Turma 2TIAPY
 
-**Vídeo demonstrativo (não listado):** (inserir o link após publicar o vídeo)
+**Demonstração da solução em funcionamento:** sequência de prints em [`evidencias/prints/`](evidencias/prints/), cobrindo a execução no Colab, as métricas v1 x v2 e os três cenários de falha (elétrica, mecânica e manutenção planejada).
 
 **Documento final:** [`docs/Sprint4_Documentacao_Final_PLN.pdf`](docs/Sprint4_Documentacao_Final_PLN.pdf)
 
@@ -18,6 +18,7 @@ Processamento de Linguagem Natural aplicado ao digital twin de monitoramento e m
 | `notebooks/` | Notebooks das Sprints 1, 2 e 3 com as saídas originais e notas "Revisão Sprint 4", e o notebook da Sprint 4 executado |
 | `dados/` | `ativos_sprint2.json`, cadastro dos 10 motores usado pelas Sprints 3 e 4 |
 | `evidencias/` | Métricas exportadas, painel v1 x v2, figuras, relatório operacional v2 e fichas dos cenários de falha |
+| `evidencias/prints/` | Sequência de prints da solução em funcionamento (demonstração da entrega) |
 
 ## Resumo dos resultados (v1 = Sprint 3, v2 = Sprint 4)
 
